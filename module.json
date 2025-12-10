@@ -2,6 +2,8 @@
   "id": "068-snow-dungeon",
   "title": "068 Snow dungeon",
   "version": "1.0.0",
+  "manifest": "https://raw.githubusercontent.com/D20dragon/068-Snow-dungeon/main/module.json",
+"download": "https://github.com/D20dragon/068-Snow-dungeon/releases/download/1.0.0/068-snow-dungeon.zip",
   "compatibility": {
     "minimum": "10",
     "verified": "13"
